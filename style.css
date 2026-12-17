@@ -1,0 +1,196 @@
+
+/* DISEÑO GENERAL */
+
+body {
+    background-color: black;
+    background-image: url("fotosWeb/PedriFermin.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    background-position: center top;
+
+    margin: 0;
+    min-height: 100vh;
+    padding-top: 19vw;
+    box-sizing: border-box;
+
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+
+/* TÍTULO PRINCIPAL */
+
+h1 {
+    font-size: 40px;
+    font-weight: bold;
+    color: #edbb00;
+    text-align: center;
+    text-shadow: 2px 2px 8px black;
+}
+
+
+/* TÍTULOS DE LOS APARTADOS */
+
+h2 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #edbb00;
+}
+
+
+/* TEXTOS GENERALES */
+
+p {
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 1.6;
+    color: white;
+}
+
+
+/* ESTRUCTURA DEL CV */
+
+.cv {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto auto;
+
+    gap: 30px;
+    padding: 30px;
+    align-items: center;
+}
+
+
+/* DISEÑO GENERAL DE LAS CUADRÍCULAS */
+
+.datos,
+.formacion,
+.experiencia,
+.habilidades {
+    padding: 25px;
+    border-radius: 20px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6);
+
+    transition: transform 0.3s;
+}
+
+
+/* DATOS PERSONALES - AZUL */
+
+.datos {
+    grid-column: 1;
+    grid-row: 1;
+
+    background-color: rgba(0, 45, 114, 0.25);
+    border: 2px solid #2458a6;
+}
+
+
+/* FORMACIÓN - GRANATE */
+
+.formacion {
+    grid-column: 3;
+    grid-row: 1;
+
+    background-color: rgba(100, 0, 45, 0.25);
+    border: 2px solid #a50044;
+}
+
+
+/* EXPERIENCIA LABORAL - GRANATE */
+
+.experiencia {
+    grid-column: 1;
+    grid-row: 2;
+
+    background-color: rgba(100, 0, 45, 0.25);
+    border: 2px solid #a50044;
+}
+
+
+/* HABILIDADES - AZUL */
+
+.habilidades {
+    grid-column: 3;
+    grid-row: 2;
+
+    background-color: rgba(0, 45, 114, 0.25);
+    border: 2px solid #2458a6;
+}
+
+
+/* PERFIL CENTRAL */
+
+.foto {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    text-align: center;
+}
+
+.foto h2 {
+    font-size: 30px;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+}
+
+.foto p {
+    font-size: 16px;
+    color: #edbb00;
+    text-shadow: 2px 2px 5px black;
+}
+
+
+/* FOTOGRAFÍA DE PERFIL */
+
+.foto img {
+    width: 250px;
+    height: 250px;
+    max-width: 90%;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 5px solid #a50044;
+    box-shadow: 0 0 25px #004d98;
+}
+
+
+/* EFECTO AL PASAR EL RATÓN */
+
+.datos:hover,
+.formacion:hover,
+.experiencia:hover,
+.habilidades:hover {
+    transform: scale(1.05);
+    border-color: #edbb00;
+}
+
+
+/* ADAPTACIÓN A MÓVILES */
+
+@media (max-width: 768px) {
+
+    .cv {
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .foto {
+        order: -1;
+    }
+
+    .datos,
+    .formacion,
+    .experiencia,
+    .habilidades {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+}
